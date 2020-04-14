@@ -16,7 +16,7 @@ npm i ngx-repository
 
 ## How to use
 
-The first step is to import the ```typescript NgxRepository ``` module : 
+The first step is to import the ``typescript NgxRepository `` module : 
 
 ```typescript
 // ...
