@@ -4,7 +4,7 @@ NgxRepository is an Angular library to make a software DAO layer to access resou
 
 * [Installation](#installation)
 * [How to use](#how-to-use)
-** [Import module](#import-module)
+    * [Import module](#import-module)
 
 
 ## Installation
@@ -16,6 +16,8 @@ npm i ngx-repository
 ```
 
 ## How to use
+
+### Import module
 
 The first step is to import the ` NgxRepository` module : 
 
