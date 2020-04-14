@@ -19,13 +19,13 @@ npm i ngx-repository
 The first step is to import the ```typescript NgxRepository ``` module : 
 
 ```typescript
+...
 import {NgxRepositoryModule} from 'ngx-repository';
+...
 
 @NgModule({
   declarations: [
-    AppComponent,
-    LibrariesComponent,
-    LibraryComponent
+    AppComponent
   ],
   imports: [
     BrowserModule,
